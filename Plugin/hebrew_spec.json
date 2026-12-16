@@ -1,0 +1,26 @@
+[
+  {
+    "local": "titan_stage/plugin/windows/HebrewSubtitleDownloader.dll",
+    "dest": "%Plugins%/Windows/HebrewSubtitleDownloader.dll"
+  },
+  {
+    "local": "titan_stage/subtitle/SubsCenterOrg.dll",
+    "dest": "%Base%/SubtitleDownloaders/SubsCenterOrg.dll"
+  },
+  {
+    "local": "titan_stage/subtitle/SubsCenterOrg.xml",
+    "dest": "%Base%/SubtitleDownloaders/SubsCenterOrg.xml"
+  },
+  {
+    "local": "titan_stage/subtitle/Sratim.dll",
+    "dest": "%Base%/SubtitleDownloaders/Sratim.dll"
+  },
+  {
+    "local": "titan_stage/subtitle/SratimUtils.dll",
+    "dest": "%Base%/SubtitleDownloaders/SratimUtils.dll"
+  },
+  {
+    "local": "titan_stage/subtitle/SubtitleDownloader.dll",
+    "dest": "%Plugins%/Windows/SubtitleDownloader.dll"
+  }
+]
