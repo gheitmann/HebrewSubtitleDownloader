@@ -22,6 +22,15 @@ Install from MediaPortal Configuration via *Extensions -> File -> Install packag
 - Provider modules loaded in a 1.39 x64 probe: `Sratim.SratimDownloader`, `SubsCenterOrg.SubsCenterOrgDownloader` and their configuration types resolve against `SubtitleDownloader.dll` 3.0.14.0.
 - Not tested: live subtitle downloads from subscenter.org / sratim sites (no provider account/network validation performed).
 
+## Screenshots
+
+No screenshots are published for this repository. HebrewSubtitleDownloader is a
+SubCentral subtitle provider without its own skin window; its window is a stub
+that shows "Missing or invalid file" and owns no layout controls. Its provider
+feature is verified through the installed SubCentral provider search
+(`mp-tools/audit/manifests/hebrewsubtitledownloader.json`), not through a
+screenshot.
+
 ## Building
 
 Projects are in `HebrewSubtitleDownloader/`, `SubsCenterOrg/`, `Sratim/` and `SratimUtils/` under `trunk/`. Target framework is .NET Framework 4.7.2; references point to the MediaPortal 1.39 assemblies and `SubtitleDownloader.dll`.
