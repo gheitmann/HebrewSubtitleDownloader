@@ -1,5 +1,13 @@
 # HebrewSubtitleDownloader
 
+## Original project
+
+- Original repository: https://code.google.com/archive/p/hebrewsubtitledownloader/
+- Original author(s): yoavain
+- Licence: No licence file in the archived source; all rights remain with the original author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Hebrew subtitle provider plugin for SubCentral on MediaPortal 1.39 (x86 and x64). It registers the SubsCenterOrg and Sratim subtitle downloaders for SubCentral.
 
 ## Package
